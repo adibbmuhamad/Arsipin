@@ -1,0 +1,6 @@
+{
+  "name": "Arsipin",
+  "description": "Scan Dokumen Tanpa Iklan. Pemindai PDF cepat, rapi, dan bebas gangguan dengan penyimpanan lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18">
+        <!-- White Document page with folded corner -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M18,10 L46,10 L58,22 L58,62 C58,65.3 55.3,68 52,68 L18,68 C14.7,68 12,65.3 12,62 L12,16 C12,12.7 14.7,10 18,10 Z" />
+        <!-- Corner fold -->
+        <path
+            android:fillColor="#DBEAFE"
+            android:pathData="M46,10 L58,22 L46,22 Z" />
+        <!-- Letter A symbol in Blue (#2563EB) -->
+        <path
+            android:fillColor="#2563EB"
+            android:pathData="M30,28 L34,28 L42,48 L37,48 L35,43 L29,43 L27,48 L22,48 Z M32,34 L30,40 L34,40 Z" />
+        <!-- Scanner line accent in Green (#10B981) -->
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M8,37 L64,37 L64,41 L8,41 Z" />
+        <!-- Camera viewfinder corners in Green -->
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M6,6 L18,6 L18,10 L10,10 L10,18 L6,18 Z M66,6 L54,6 L54,10 L62,10 L62,18 L66,18 Z M6,66 L18,66 L18,62 L10,62 L10,54 L6,54 Z M66,66 L54,66 L54,62 L62,62 L62,54 L66,54 Z" />
+    </group>
+</vector>
